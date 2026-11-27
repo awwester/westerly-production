@@ -1,0 +1,17 @@
+# Live projects stay in Ableton's own folders; never commit sets or their backups
+*.als
+Backup/
+Ableton Project Info/
+
+# Large audio: keep harvested MIDI in git, audio stems only if Adam decides to
+*.wav
+*.aif
+*.aiff
+*.flac
+*.mp3
+
+# OS and editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
